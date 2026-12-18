@@ -1,0 +1,15 @@
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\bin\Debug\netstandard2.1\Application1.deps.json
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\bin\Debug\netstandard2.1\Application1.dll
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\bin\Debug\netstandard2.1\Application1.pdb
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\bin\Debug\netstandard2.1\Model.dll
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\bin\Debug\netstandard2.1\Shared.dll
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\bin\Debug\netstandard2.1\Model.pdb
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\bin\Debug\netstandard2.1\Shared.pdb
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\obj\Debug\netstandard2.1\Application1.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\obj\Debug\netstandard2.1\Application1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\obj\Debug\netstandard2.1\Application1.AssemblyInfoInputs.cache
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\obj\Debug\netstandard2.1\Application1.AssemblyInfo.cs
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\obj\Debug\netstandard2.1\Application1.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\obj\Debug\netstandard2.1\Applicat.B55145CA.Up2Date
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\obj\Debug\netstandard2.1\Application1.dll
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Application\obj\Debug\netstandard2.1\Application1.pdb
