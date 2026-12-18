@@ -22,6 +22,11 @@ namespace Presentation
             _engine.OnTickCompleted += HandleTickCompleted;
             _engine.OnGameOverReached += HandleGameOverReached;
         }
+        /// <summary>
+        /// Запуск сессии
+        /// </summary>
+        /// <param name="speedMs">Задержка в мс</param>
+        /// <returns>реузльтат операции обёрнутый в таск</returns>
         public Task<bool> RunSessionAsync(int speedMs)
         {
             _sessionTaskSource = new TaskCompletionSource<bool>();

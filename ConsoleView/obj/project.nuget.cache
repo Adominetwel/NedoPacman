@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "09tf2DifuA0=",
+  "dgSpecHash": "6VJg7nVxr/Q=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\ConsoleView\\ConsoleView.csproj",
+  "projectFilePath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\ConsoleView\\ConsoleView.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Пользователь\\.nuget\\packages\\dapper\\2.0.123\\dapper.2.0.123.nupkg.sha512",
     "C:\\Users\\Пользователь\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\1.0.0\\microsoft.bcl.asyncinterfaces.1.0.0.nupkg.sha512",

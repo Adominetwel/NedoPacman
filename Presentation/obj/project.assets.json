@@ -2035,11 +2035,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Presentation\\Presentation.csproj",
+      "projectUniqueName": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Presentation\\Presentation.csproj",
       "projectName": "Presentation",
-      "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Presentation\\Presentation.csproj",
+      "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Presentation\\Presentation.csproj",
       "packagesPath": "C:\\Users\\Пользователь\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Presentation\\obj\\",
+      "outputPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Presentation\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Пользователь\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -2057,11 +2057,11 @@
           "framework": "netstandard2.1",
           "targetAlias": "netstandard2.1",
           "projectReferences": {
-            "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Application\\Application1.csproj": {
-              "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Application\\Application1.csproj"
+            "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Application\\Application1.csproj": {
+              "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Application\\Application1.csproj"
             },
-            "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\ConsoleView\\ConsoleView.csproj": {
-              "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\ConsoleView\\ConsoleView.csproj"
+            "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\ConsoleView\\ConsoleView.csproj": {
+              "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\ConsoleView\\ConsoleView.csproj"
             }
           }
         }

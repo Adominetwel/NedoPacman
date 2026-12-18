@@ -1998,11 +1998,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\ConsoleView\\ConsoleView.csproj",
+      "projectUniqueName": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\ConsoleView\\ConsoleView.csproj",
       "projectName": "ConsoleView",
-      "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\ConsoleView\\ConsoleView.csproj",
+      "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\ConsoleView\\ConsoleView.csproj",
       "packagesPath": "C:\\Users\\Пользователь\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\ConsoleView\\obj\\",
+      "outputPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\ConsoleView\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Пользователь\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -2020,11 +2020,11 @@
           "framework": "netstandard2.1",
           "targetAlias": "netstandard2.1",
           "projectReferences": {
-            "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\DAL\\DAL.csproj": {
-              "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\DAL\\DAL.csproj"
+            "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\DAL\\DAL.csproj": {
+              "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\DAL\\DAL.csproj"
             },
-            "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Shared\\Shared.csproj": {
-              "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Shared\\Shared.csproj"
+            "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Shared\\Shared.csproj": {
+              "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Shared\\Shared.csproj"
             }
           }
         }

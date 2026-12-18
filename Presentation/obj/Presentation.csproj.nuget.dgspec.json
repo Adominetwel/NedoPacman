@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Presentation\\Presentation.csproj": {}
+    "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Presentation\\Presentation.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Application\\Application1.csproj": {
+    "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Application\\Application1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Application\\Application1.csproj",
+        "projectUniqueName": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Application\\Application1.csproj",
         "projectName": "Application1",
-        "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Application\\Application1.csproj",
+        "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Application\\Application1.csproj",
         "packagesPath": "C:\\Users\\Пользователь\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Application\\obj\\",
+        "outputPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Application\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Пользователь\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -29,8 +29,8 @@
             "framework": "netstandard2.1",
             "targetAlias": "netstandard2.1",
             "projectReferences": {
-              "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Model\\Model.csproj": {
-                "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Model\\Model.csproj"
+              "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Model\\Model.csproj": {
+                "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Model\\Model.csproj"
               }
             }
           }
@@ -71,14 +71,14 @@
         }
       }
     },
-    "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\ConsoleView\\ConsoleView.csproj": {
+    "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\ConsoleView\\ConsoleView.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\ConsoleView\\ConsoleView.csproj",
+        "projectUniqueName": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\ConsoleView\\ConsoleView.csproj",
         "projectName": "ConsoleView",
-        "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\ConsoleView\\ConsoleView.csproj",
+        "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\ConsoleView\\ConsoleView.csproj",
         "packagesPath": "C:\\Users\\Пользователь\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\ConsoleView\\obj\\",
+        "outputPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\ConsoleView\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Пользователь\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -96,11 +96,11 @@
             "framework": "netstandard2.1",
             "targetAlias": "netstandard2.1",
             "projectReferences": {
-              "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\DAL\\DAL.csproj": {
-                "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\DAL\\DAL.csproj"
+              "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\DAL\\DAL.csproj": {
+                "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\DAL\\DAL.csproj"
               },
-              "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Shared\\Shared.csproj": {
-                "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Shared\\Shared.csproj"
+              "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Shared\\Shared.csproj": {
+                "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Shared\\Shared.csproj"
               }
             }
           }
@@ -147,14 +147,14 @@
         }
       }
     },
-    "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\DAL\\DAL.csproj": {
+    "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\DAL\\DAL.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\DAL\\DAL.csproj",
+        "projectUniqueName": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\DAL\\DAL.csproj",
         "projectName": "DAL",
-        "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\DAL\\DAL.csproj",
+        "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\DAL\\DAL.csproj",
         "packagesPath": "C:\\Users\\Пользователь\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\DAL\\obj\\",
+        "outputPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\DAL\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Пользователь\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -172,11 +172,11 @@
             "framework": "netstandard2.1",
             "targetAlias": "netstandard2.1",
             "projectReferences": {
-              "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Model\\Model.csproj": {
-                "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Model\\Model.csproj"
+              "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Model\\Model.csproj": {
+                "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Model\\Model.csproj"
               },
-              "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Shared\\Shared.csproj": {
-                "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Shared\\Shared.csproj"
+              "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Shared\\Shared.csproj": {
+                "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Shared\\Shared.csproj"
               }
             }
           }
@@ -235,14 +235,14 @@
         }
       }
     },
-    "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Model\\Model.csproj": {
+    "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Model\\Model.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Model\\Model.csproj",
+        "projectUniqueName": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Model\\Model.csproj",
         "projectName": "Model",
-        "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Model\\Model.csproj",
+        "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Model\\Model.csproj",
         "packagesPath": "C:\\Users\\Пользователь\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Model\\obj\\",
+        "outputPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Model\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Пользователь\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -260,8 +260,8 @@
             "framework": "netstandard2.1",
             "targetAlias": "netstandard2.1",
             "projectReferences": {
-              "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Shared\\Shared.csproj": {
-                "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Shared\\Shared.csproj"
+              "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Shared\\Shared.csproj": {
+                "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Shared\\Shared.csproj"
               }
             }
           }
@@ -308,14 +308,14 @@
         }
       }
     },
-    "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Presentation\\Presentation.csproj": {
+    "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Presentation\\Presentation.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Presentation\\Presentation.csproj",
+        "projectUniqueName": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Presentation\\Presentation.csproj",
         "projectName": "Presentation",
-        "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Presentation\\Presentation.csproj",
+        "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Presentation\\Presentation.csproj",
         "packagesPath": "C:\\Users\\Пользователь\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Presentation\\obj\\",
+        "outputPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Presentation\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Пользователь\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -333,11 +333,11 @@
             "framework": "netstandard2.1",
             "targetAlias": "netstandard2.1",
             "projectReferences": {
-              "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Application\\Application1.csproj": {
-                "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Application\\Application1.csproj"
+              "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Application\\Application1.csproj": {
+                "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Application\\Application1.csproj"
               },
-              "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\ConsoleView\\ConsoleView.csproj": {
-                "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\ConsoleView\\ConsoleView.csproj"
+              "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\ConsoleView\\ConsoleView.csproj": {
+                "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\ConsoleView\\ConsoleView.csproj"
               }
             }
           }
@@ -378,14 +378,14 @@
         }
       }
     },
-    "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Shared\\Shared.csproj": {
+    "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Shared\\Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Shared\\Shared.csproj",
+        "projectUniqueName": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Shared\\Shared.csproj",
         "projectName": "Shared",
-        "projectPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Shared\\Shared.csproj",
+        "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Shared\\Shared.csproj",
         "packagesPath": "C:\\Users\\Пользователь\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Shared\\obj\\",
+        "outputPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Shared\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Пользователь\\AppData\\Roaming\\NuGet\\NuGet.Config",

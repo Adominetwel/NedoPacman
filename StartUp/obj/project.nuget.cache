@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "DBo7hJqp1aA=",
+  "dgSpecHash": "myc89oGggJ0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Пользователь\\Downloads\\NedoPacmanVuZ\\NedoPacmanVuZ\\NedoPacmanVuZ\\Startup\\Startup.csproj",
+  "projectFilePath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Startup\\Startup.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Пользователь\\.nuget\\packages\\dapper\\2.0.123\\dapper.2.0.123.nupkg.sha512",
     "C:\\Users\\Пользователь\\.nuget\\packages\\microsoft.entityframeworkcore\\5.0.17\\microsoft.entityframeworkcore.5.0.17.nupkg.sha512",
