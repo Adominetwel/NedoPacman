@@ -8,6 +8,12 @@ namespace DAL.UnitOfWork;
 
 public interface IUnitOfWork : IDisposable
 {
+    /// <summary>
+    /// Комит операции
+    /// </summary>
     void Commit();
+    /// <summary>
+    /// Откат операции
+    /// </summary>
     void RollBack();
 }
