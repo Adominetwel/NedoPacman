@@ -603,6 +603,19 @@
           }
         }
       },
+      "Application1/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "dependencies": {
+          "Model": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Application1.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Application1.dll": {}
+        }
+      },
       "DAL/1.0.0": {
         "type": "project",
         "framework": ".NETStandard,Version=v2.1",
@@ -643,6 +656,22 @@
         },
         "runtime": {
           "bin/placeholder/Shared.dll": {}
+        }
+      },
+      "ViewModel/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "dependencies": {
+          "Application1": "1.0.0",
+          "DAL": "1.0.0",
+          "Model": "1.0.0",
+          "Shared": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/ViewModel.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ViewModel.dll": {}
         }
       }
     }
@@ -1969,6 +1998,11 @@
         "version.txt"
       ]
     },
+    "Application1/1.0.0": {
+      "type": "project",
+      "path": "../Application/Application1.csproj",
+      "msbuildProject": "../Application/Application1.csproj"
+    },
     "DAL/1.0.0": {
       "type": "project",
       "path": "../DAL/DAL.csproj",
@@ -1983,13 +2017,18 @@
       "type": "project",
       "path": "../Shared/Shared.csproj",
       "msbuildProject": "../Shared/Shared.csproj"
+    },
+    "ViewModel/1.0.0": {
+      "type": "project",
+      "path": "../ViewModel/ViewModel.csproj",
+      "msbuildProject": "../ViewModel/ViewModel.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "netstandard2.1": [
-      "DAL >= 1.0.0",
       "Ninject >= 3.3.6",
-      "Shared >= 1.0.0"
+      "Shared >= 1.0.0",
+      "ViewModel >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -2020,11 +2059,11 @@
           "framework": "netstandard2.1",
           "targetAlias": "netstandard2.1",
           "projectReferences": {
-            "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\DAL\\DAL.csproj": {
-              "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\DAL\\DAL.csproj"
-            },
             "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Shared\\Shared.csproj": {
               "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\Shared\\Shared.csproj"
+            },
+            "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\ViewModel\\ViewModel.csproj": {
+              "projectPath": "C:\\Users\\Пользователь\\Desktop\\52\\NedoPacman\\ViewModel\\ViewModel.csproj"
             }
           }
         }

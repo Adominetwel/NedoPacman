@@ -72,3 +72,7 @@ C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\ConsoleV
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\ConsoleView\bin\Release\netstandard2.1\Shared.pdb
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\ConsoleView\bin\Release\netstandard2.1\Model.pdb
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\ConsoleView\obj\Release\netstandard2.1\ConsoleV.40BA7453.Up2Date
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\ConsoleView\bin\Release\netstandard2.1\Application1.dll
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\ConsoleView\bin\Release\netstandard2.1\ViewModel.dll
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\ConsoleView\bin\Release\netstandard2.1\ViewModel.pdb
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\ConsoleView\bin\Release\netstandard2.1\Application1.pdb

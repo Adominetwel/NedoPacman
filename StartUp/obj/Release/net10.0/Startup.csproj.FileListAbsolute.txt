@@ -167,14 +167,14 @@ C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Release\net10.0\ConsoleView.dll
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Release\net10.0\DAL.dll
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Release\net10.0\Model.dll
-C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Release\net10.0\Presentation.dll
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Release\net10.0\Shared.dll
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Release\net10.0\Application1.pdb
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Release\net10.0\ConsoleView.pdb
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Release\net10.0\DAL.pdb
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Release\net10.0\Model.pdb
-C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Release\net10.0\Presentation.pdb
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Release\net10.0\Shared.pdb
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Release\net10.0\Startup.csproj.Up2Date
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Release\net10.0\Startup.genruntimeconfig.cache
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Release\net10.0\ref\Startup.dll
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Release\net10.0\ViewModel.dll
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Release\net10.0\ViewModel.pdb

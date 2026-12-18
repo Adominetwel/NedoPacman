@@ -59,3 +59,56 @@ C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Model\ob
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.csproj.Up2Date
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.dll
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.pdb
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Model.deps.json
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Model.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Model.pdb
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Shared.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Shared.pdb
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.csproj.AssemblyReference.cache
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.AssemblyInfoInputs.cache
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.AssemblyInfo.cs
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.csproj.CoreCompileInputs.cache
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.csproj.Up2Date
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.pdb
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Model.deps.json
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Model.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Model.pdb
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Shared.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Shared.pdb
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.csproj.AssemblyReference.cache
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.AssemblyInfoInputs.cache
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.AssemblyInfo.cs
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.csproj.CoreCompileInputs.cache
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.csproj.Up2Date
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.pdb
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Model.deps.json
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Model.dll
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Model.pdb
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Shared.dll
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Model\bin\Debug\netstandard2.1\Shared.pdb
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.AssemblyInfoInputs.cache
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.AssemblyInfo.cs
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.csproj.Up2Date
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.dll
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Model\obj\Debug\netstandard2.1\Model.pdb
+C:\Users\Пользователь\Desktop\52\NedoPacman\Model\bin\Debug\netstandard2.1\Model.deps.json
+C:\Users\Пользователь\Desktop\52\NedoPacman\Model\bin\Debug\netstandard2.1\Model.dll
+C:\Users\Пользователь\Desktop\52\NedoPacman\Model\bin\Debug\netstandard2.1\Model.pdb
+C:\Users\Пользователь\Desktop\52\NedoPacman\Model\bin\Debug\netstandard2.1\Shared.dll
+C:\Users\Пользователь\Desktop\52\NedoPacman\Model\bin\Debug\netstandard2.1\Shared.pdb
+C:\Users\Пользователь\Desktop\52\NedoPacman\Model\obj\Debug\netstandard2.1\Model.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Desktop\52\NedoPacman\Model\obj\Debug\netstandard2.1\Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Пользователь\Desktop\52\NedoPacman\Model\obj\Debug\netstandard2.1\Model.AssemblyInfoInputs.cache
+C:\Users\Пользователь\Desktop\52\NedoPacman\Model\obj\Debug\netstandard2.1\Model.AssemblyInfo.cs
+C:\Users\Пользователь\Desktop\52\NedoPacman\Model\obj\Debug\netstandard2.1\Model.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\52\NedoPacman\Model\obj\Debug\netstandard2.1\Model.sourcelink.json
+C:\Users\Пользователь\Desktop\52\NedoPacman\Model\obj\Debug\netstandard2.1\Model.csproj.Up2Date
+C:\Users\Пользователь\Desktop\52\NedoPacman\Model\obj\Debug\netstandard2.1\Model.dll
+C:\Users\Пользователь\Desktop\52\NedoPacman\Model\obj\Debug\netstandard2.1\Model.pdb

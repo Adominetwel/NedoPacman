@@ -3,7 +3,8 @@
   <Project Path="ConsoleView/ConsoleView.csproj" Id="f685bfe9-d05a-4476-a77c-71cf9ef39a73" />
   <Project Path="DAL/DAL.csproj" Id="57ec2b9d-a2eb-4aa0-bd00-1428e1bbd93a" />
   <Project Path="Model/Model.csproj" Id="dccf637e-9758-48ec-b95a-7f415a282bd2" />
-  <Project Path="Presentation/Presentation.csproj" Id="e07298fa-7119-4b0e-9328-1ef23d656f2c" />
   <Project Path="Shared/Shared.csproj" Id="d2ef6690-9049-4ac7-9354-46b94222b51e" />
   <Project Path="Startup/Startup.csproj" Id="2a749c94-ba41-40e0-85fb-a94cb050c070" />
+  <Project Path="ViewModel/ViewModel.csproj" Id="4d907683-2e9f-4216-9235-69b823416567" />
+  <Project Path="WpfView/WpfView.csproj" Id="68440d93-209b-44d5-bc2c-74ffef25de28" />
 </Solution>

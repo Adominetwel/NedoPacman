@@ -10,30 +10,44 @@ namespace Application1.Services
 {
     public class GameEngine
     {
-        private readonly GameCore _gameCore;
-        private readonly IInputProvider _inputProvider;
-        private bool _isRunning;
+        public GameCore GameCore;
+        private InputDirectionDto _pendingDirection = InputDirectionDto.None;
+        private bool _pendingShoot;
         public event Action? OnTickCompleted;
         public event Action<bool>? OnGameOverReached;
-        public GameCore GameCore => _gameCore;
-        public GameEngine(GameCore gameCore, IInputProvider inputProvider)
+        public GameEngine(GameCore gameCore)
         {
-            _gameCore = gameCore ?? throw new ArgumentNullException(nameof(gameCore));
-            _inputProvider = inputProvider ?? throw new ArgumentNullException(nameof(inputProvider));
+            GameCore = gameCore ?? throw new ArgumentNullException(nameof(gameCore));
         }
+        /// <summary>
+        /// Сохраняет направление движения до следующего игрового тика
+        /// </summary>
+        /// <param name="direction">Направление движения</param>
+        public void SetDirection(InputDirectionDto direction)
+        {
+            if (direction.X != 0 || direction.Y != 0)
+            {
+                _pendingDirection = direction;
+            }
+        }
+        /// <summary>
+        /// Ставит выстрел в очередь на следующий игровой тик
+        /// </summary>
+        public void QueueShoot() => _pendingShoot = true;
         /// <summary>
         /// Выполняет один шаг игры
         /// </summary>
         public void Tick()
         {
-            if (_gameCore.IsGameOver) return;
-            InputDirectionDto dirDto = _inputProvider.GetNextDirection();
-            Vector2 currentDir = new Vector2(dirDto.X, dirDto.Y);
-            bool shootPressed = _inputProvider.IsShootPressed();
-            _gameCore.Update(currentDir, shootPressed);
+            if (GameCore.IsGameOver) return;
+            var dir = new Vector2(_pendingDirection.X, _pendingDirection.Y);
+            bool shoot = _pendingShoot;
+            _pendingDirection = InputDirectionDto.None;
+            _pendingShoot = false;
+            GameCore.Update(dir, shoot);
             OnTickCompleted?.Invoke();
-            if (_gameCore.IsGameOver)
-                OnGameOverReached?.Invoke(_gameCore.IsWin);
+            if (GameCore.IsGameOver)
+                OnGameOverReached?.Invoke(GameCore.IsWin);
         }
     }
 }

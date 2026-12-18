@@ -25,3 +25,40 @@ C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Shared\o
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.csproj.CoreCompileInputs.cache
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.dll
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.pdb
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Shared\bin\Debug\netstandard2.1\Shared.deps.json
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Shared\bin\Debug\netstandard2.1\Shared.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Shared\bin\Debug\netstandard2.1\Shared.pdb
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.AssemblyInfoInputs.cache
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.AssemblyInfo.cs
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.csproj.CoreCompileInputs.cache
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.pdb
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Shared\bin\Debug\netstandard2.1\Shared.deps.json
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Shared\bin\Debug\netstandard2.1\Shared.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Shared\bin\Debug\netstandard2.1\Shared.pdb
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.AssemblyInfoInputs.cache
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.AssemblyInfo.cs
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.csproj.CoreCompileInputs.cache
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.pdb
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Shared\bin\Debug\netstandard2.1\Shared.deps.json
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Shared\bin\Debug\netstandard2.1\Shared.dll
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Shared\bin\Debug\netstandard2.1\Shared.pdb
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.AssemblyInfoInputs.cache
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.AssemblyInfo.cs
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.dll
+C:\Users\Пользователь\Downloads\5252525525252\NedoPacmanVuZ\NedoPacmanVuZ\Shared\obj\Debug\netstandard2.1\Shared.pdb
+C:\Users\Пользователь\Desktop\52\NedoPacman\Shared\bin\Debug\netstandard2.1\Shared.deps.json
+C:\Users\Пользователь\Desktop\52\NedoPacman\Shared\bin\Debug\netstandard2.1\Shared.dll
+C:\Users\Пользователь\Desktop\52\NedoPacman\Shared\bin\Debug\netstandard2.1\Shared.pdb
+C:\Users\Пользователь\Desktop\52\NedoPacman\Shared\obj\Debug\netstandard2.1\Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Пользователь\Desktop\52\NedoPacman\Shared\obj\Debug\netstandard2.1\Shared.AssemblyInfoInputs.cache
+C:\Users\Пользователь\Desktop\52\NedoPacman\Shared\obj\Debug\netstandard2.1\Shared.AssemblyInfo.cs
+C:\Users\Пользователь\Desktop\52\NedoPacman\Shared\obj\Debug\netstandard2.1\Shared.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\52\NedoPacman\Shared\obj\Debug\netstandard2.1\Shared.sourcelink.json
+C:\Users\Пользователь\Desktop\52\NedoPacman\Shared\obj\Debug\netstandard2.1\Shared.dll
+C:\Users\Пользователь\Desktop\52\NedoPacman\Shared\obj\Debug\netstandard2.1\Shared.pdb

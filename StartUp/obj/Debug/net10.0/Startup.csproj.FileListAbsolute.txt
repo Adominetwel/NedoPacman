@@ -69,13 +69,11 @@ C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\ConsoleView.dll
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\DAL.dll
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Model.dll
-C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Presentation.dll
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Shared.dll
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Application1.pdb
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\ConsoleView.pdb
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\DAL.pdb
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Model.pdb
-C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Presentation.pdb
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Shared.pdb
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.csproj.AssemblyReference.cache
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.GeneratedMSBuildEditorConfig.editorconfig
@@ -88,3 +86,96 @@ C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.pdb
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.genruntimeconfig.cache
 C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\ref\Startup.dll
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\ViewModel.dll
+C:\Users\Пользователь\Downloads\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\ViewModel.pdb
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.csproj.AssemblyReference.cache
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.AssemblyInfoInputs.cache
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.AssemblyInfo.cs
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.csproj.CoreCompileInputs.cache
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\refint\Startup.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.pdb
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Startup.exe
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Startup.deps.json
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Startup.runtimeconfig.json
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Startup.runtimeconfig.dev.json
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Startup.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Startup.pdb
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Dapper.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.Logging.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Ninject.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Npgsql.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Application1.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\ConsoleView.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\DAL.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Model.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Shared.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\ViewModel.dll
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Application1.pdb
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\ConsoleView.pdb
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\DAL.pdb
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Model.pdb
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Shared.pdb
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\ViewModel.pdb
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.csproj.Up2Date
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.genruntimeconfig.cache
+C:\Users\ДенЧик\Downloads\Telegram Desktop\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\ref\Startup.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Startup.exe
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Startup.deps.json
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Startup.runtimeconfig.json
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Startup.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Startup.pdb
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Dapper.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.Logging.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Ninject.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Npgsql.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Application1.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\ConsoleView.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\DAL.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Model.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Shared.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\ViewModel.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Application1.pdb
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\ConsoleView.pdb
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\DAL.pdb
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Model.pdb
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\Shared.pdb
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\bin\Debug\net10.0\ViewModel.pdb
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.csproj.AssemblyReference.cache
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.AssemblyInfoInputs.cache
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.AssemblyInfo.cs
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.csproj.CoreCompileInputs.cache
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.csproj.Up2Date
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\refint\Startup.dll
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.pdb
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\Startup.genruntimeconfig.cache
+C:\Users\Dan\Downloads\АААХХААХАХАХ\NedoPacmanVuZ\NedoPacmanVuZ\Startup\obj\Debug\net10.0\ref\Startup.dll

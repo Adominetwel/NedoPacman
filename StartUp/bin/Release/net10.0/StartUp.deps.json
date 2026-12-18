@@ -12,8 +12,8 @@
           "ConsoleView": "1.0.0",
           "DAL": "1.0.0",
           "Model": "1.0.0",
-          "Presentation": "1.0.0",
-          "Shared": "1.0.0"
+          "Shared": "1.0.0",
+          "ViewModel": "1.0.0"
         },
         "runtime": {
           "Startup.dll": {}
@@ -212,7 +212,8 @@
         "dependencies": {
           "DAL": "1.0.0",
           "Ninject": "3.3.6",
-          "Shared": "1.0.0"
+          "Shared": "1.0.0",
+          "ViewModel": "1.0.0"
         },
         "runtime": {
           "ConsoleView.dll": {
@@ -249,21 +250,23 @@
           }
         }
       },
-      "Presentation/1.0.0": {
-        "dependencies": {
-          "Application1": "1.0.0",
-          "ConsoleView": "1.0.0"
-        },
+      "Shared/1.0.0": {
         "runtime": {
-          "Presentation.dll": {
+          "Shared.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
         }
       },
-      "Shared/1.0.0": {
+      "ViewModel/1.0.0": {
+        "dependencies": {
+          "Application1": "1.0.0",
+          "DAL": "1.0.0",
+          "Model": "1.0.0",
+          "Shared": "1.0.0"
+        },
         "runtime": {
-          "Shared.dll": {
+          "ViewModel.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -416,12 +419,12 @@
       "serviceable": false,
       "sha512": ""
     },
-    "Presentation/1.0.0": {
+    "Shared/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Shared/1.0.0": {
+    "ViewModel/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
