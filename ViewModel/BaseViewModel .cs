@@ -7,5 +7,6 @@ namespace ViewModel
 {
     public abstract class BaseViewModel : ObservableObject
     {
+        public abstract string ViewKey { get; }
     }
 }

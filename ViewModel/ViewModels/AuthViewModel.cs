@@ -13,6 +13,7 @@ namespace ViewModel.ViewModels
 {
     public class AuthViewModel : BaseViewModel
     {
+        public override string ViewKey => nameof(AuthViewModel);
         private readonly IRepository<User> _userRepo;
         private readonly ILevelRepository _levelRepo;
         private readonly IUnitOfWork _uow;

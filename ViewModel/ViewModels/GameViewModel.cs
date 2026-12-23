@@ -16,6 +16,7 @@ namespace ViewModel.ViewModels
 {
     public class GameViewModel : BaseViewModel, IDisposable
     {
+        public override string ViewKey => nameof(GameViewModel);
         private readonly GameEngine _engine;
         private readonly Level _level;
         private readonly LevelDto _levelDto;

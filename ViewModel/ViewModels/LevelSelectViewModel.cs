@@ -12,6 +12,7 @@ namespace ViewModel.ViewModels
 {
     public class LevelSelectViewModel : BaseViewModel
     {
+        public override string ViewKey => nameof(LevelSelectViewModel);
         private readonly ILevelRepository _levelRepo;
         private readonly IUnitOfWork _uow;
         public event Action<LevelDto>? LevelSelected;

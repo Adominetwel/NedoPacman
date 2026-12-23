@@ -13,7 +13,12 @@ namespace WpfView
     public class ViewManager : ObservableObject, IDisposable
     {
         private readonly ViewModelManager _vmManager;
-        private readonly Dictionary<Type, Func<BaseView>> _viewMap;
+        private readonly Dictionary<string, Func<BaseView>> _viewMap = new()
+        {
+            [nameof(AuthViewModel)] = () => new AuthView(),
+            [nameof(LevelSelectViewModel)] = () => new LevelSelectView(),
+            [nameof(GameViewModel)] = () => new GameView()
+        };
         private BaseView? _currentView;
         public BaseView? CurrentView
         {
@@ -23,12 +28,10 @@ namespace WpfView
         public ViewManager(ViewModelManager vmManager)
         {
             _vmManager = vmManager ?? throw new ArgumentNullException(nameof(vmManager));
-            _viewMap = new Dictionary<Type, Func<BaseView>>
-            {
-                [typeof(AuthViewModel)] = () => new AuthView(),
-                [typeof(LevelSelectViewModel)] = () => new LevelSelectView(),
-                [typeof(GameViewModel)] = () => new GameView()
-            };
+
+
+
+
             _vmManager.PropertyChanged += OnViewModelChanged;
             UpdateView(_vmManager.CurrentViewModel);
         }
@@ -41,19 +44,12 @@ namespace WpfView
         }
         private void UpdateView(BaseViewModel viewModel)
         {
-            Type vmType = viewModel.GetType();
-            if (!_viewMap.TryGetValue(vmType, out Func<BaseView>? createView))
-            {
-                throw new InvalidOperationException($"View для {vmType.Name} не зарегистрирована в ViewManager.");
-            }
+            if (!_viewMap.TryGetValue(viewModel.ViewKey, out var createView))
+                throw new InvalidOperationException($"View не найдена для ключа {viewModel.ViewKey}");
+
             BaseView view = createView();
             view.DataContext = viewModel;
             CurrentView = view;
-            view.Loaded += (_, _) =>
-            {
-                view.Focus();
-                Keyboard.Focus(view);
-            };
         }
 
         public void Dispose()
