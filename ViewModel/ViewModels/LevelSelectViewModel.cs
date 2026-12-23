@@ -32,13 +32,11 @@ namespace ViewModel.ViewModels
         {
             _levelRepo = levelRepo ?? throw new ArgumentNullException(nameof(levelRepo));
             _uow = uow ?? throw new ArgumentNullException(nameof(uow));
-
             StartLevelCommand = new RelayCommand(
-                _ => StartSelectedLevel(),
-                _ => SelectedLevel != null
+                StartSelectedLevel,
+                () => SelectedLevel != null
             );
-
-            ResetProgressCommand = new RelayCommand(_ => ResetProgress());
+            ResetProgressCommand = new RelayCommand(ResetProgress);
             LoadLevels();
         }
         private void LoadLevels()

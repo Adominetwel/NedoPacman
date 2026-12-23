@@ -14,7 +14,7 @@ namespace WpfView.Views;
 /// <summary>
 /// Логика взаимодействия для LevelSelectView.xaml
 /// </summary>
-public partial class LevelSelectView : UserControl
+public partial class LevelSelectView : BaseView
 {
     public LevelSelectView()
     {

@@ -95,7 +95,6 @@ C:\Users\Пользователь\Desktop\52\NedoPacman\WpfView\obj\Debug\net10.
 C:\Users\Пользователь\Desktop\52\NedoPacman\WpfView\obj\Debug\net10.0-windows\GeneratedInternalTypeHelper.g.cs
 C:\Users\Пользователь\Desktop\52\NedoPacman\WpfView\obj\Debug\net10.0-windows\WpfView_MarkupCompile.cache
 C:\Users\Пользователь\Desktop\52\NedoPacman\WpfView\obj\Debug\net10.0-windows\WpfView_MarkupCompile.lref
-C:\Users\Пользователь\Desktop\52\NedoPacman\WpfView\obj\Debug\net10.0-windows\ViewTemplates.baml
 C:\Users\Пользователь\Desktop\52\NedoPacman\WpfView\obj\Debug\net10.0-windows\WpfView.g.resources
 C:\Users\Пользователь\Desktop\52\NedoPacman\WpfView\obj\Debug\net10.0-windows\WpfView.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\Пользователь\Desktop\52\NedoPacman\WpfView\obj\Debug\net10.0-windows\WpfView.AssemblyInfoInputs.cache

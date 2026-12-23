@@ -67,13 +67,10 @@ namespace NedoPacmanVuZ.Startup
         private static void RunWpf(ViewModelManager vmManager)
         {
             var app = new Application();
-            app.Resources.MergedDictionaries.Add(new ResourceDictionary
-            {
-                Source = new Uri("pack://application:,,,/WpfView;component/ViewTemplates.xaml", UriKind.Absolute)
-            });
+            using var viewManager = new ViewManager(vmManager);
             var mainWindow = new MainWindow
             {
-                DataContext = vmManager
+                DataContext = viewManager
             };
             app.Run(mainWindow);
         }

@@ -72,18 +72,18 @@ namespace ConsoleView.ConsoleView
                 {
                     Console.Write(" Введите имя нового игрока: ");
                     vm.NewUsername = Console.ReadLine() ?? string.Empty;
-                    if (vm.CreateNewUserCommand.CanExecute(null))
+                    if (vm.CreateNewUserCommand.CanExecute())
                     {
-                        vm.CreateNewUserCommand.Execute(null);
+                        vm.CreateNewUserCommand.Execute();
                         break;
                     }
                 }
                 else if (int.TryParse(input, out int idx) && idx > 0 && idx <= vm.Users.Count)
-                {
+                {   
                     vm.SelectedUser = vm.Users[idx - 1];
-                    if (vm.SelectExistingUserCommand.CanExecute(null))
+                    if (vm.SelectExistingUserCommand.CanExecute())
                     {
-                        vm.SelectExistingUserCommand.Execute(null);
+                        vm.SelectExistingUserCommand.Execute();
                         break;
                     }
                 }
@@ -141,7 +141,7 @@ namespace ConsoleView.ConsoleView
                     Console.ResetColor();
                     if (Console.ReadKey(true).Key == ConsoleKey.Y)
                     {
-                        vm.ResetProgressCommand.Execute(null);
+                        vm.ResetProgressCommand.Execute();
                         selectedIndex = 0;
                     }
                 }
@@ -149,9 +149,9 @@ namespace ConsoleView.ConsoleView
                 {
                     Console.Clear();
                     vm.SelectedLevel = vm.Levels[selectedIndex];
-                    if (vm.StartLevelCommand.CanExecute(null))
+                    if (vm.StartLevelCommand.CanExecute())
                     {
-                        vm.StartLevelCommand.Execute(null);
+                        vm.StartLevelCommand.Execute();
                         break;
                     }
                 }
@@ -189,7 +189,7 @@ namespace ConsoleView.ConsoleView
                     var key = Console.ReadKey(true).Key;
                     if (key == ConsoleKey.F)
                     {
-                        vm.ShootCommand.Execute(null);
+                        vm.ShootCommand.Execute();
                         continue;
                     }
                     var dir = key switch
@@ -210,7 +210,7 @@ namespace ConsoleView.ConsoleView
                 if (!token.IsCancellationRequested && vm.IsGameOver)
                 {
                     _renderer.Close();
-                    vm.ReturnToMenuCommand.Execute(null);
+                    vm.ReturnToMenuCommand.Execute();
                 }
             })
             { IsBackground = true }.Start();

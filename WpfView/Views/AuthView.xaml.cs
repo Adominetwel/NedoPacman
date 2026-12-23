@@ -9,12 +9,12 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
-
+using WpfView;
 namespace WpfView.Views;
 /// <summary>
 /// Логика взаимодействия для AuthView.xaml
 /// </summary>
-public partial class AuthView : UserControl
+public partial class AuthView : BaseView
 {
     public AuthView()
     {

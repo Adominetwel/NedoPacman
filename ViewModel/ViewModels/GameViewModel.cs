@@ -24,6 +24,10 @@ namespace ViewModel.ViewModels
         private CancellationTokenSource? _loopCts;
         public event Action? ExitToMenuRequested;
         public GameStateDto State { get; } = new();
+        public RelayCommand MoveUpCommand { get; }
+        public RelayCommand MoveDownCommand { get; }
+        public RelayCommand MoveLeftCommand { get; }
+        public RelayCommand MoveRightCommand { get; }
         private bool _isGameOver;
         public bool IsGameOver
         {
@@ -47,8 +51,8 @@ namespace ViewModel.ViewModels
             _levelRepo = levelRepo ?? throw new ArgumentNullException(nameof(levelRepo));
             _uow = uow ?? throw new ArgumentNullException(nameof(uow));
             MoveCommand = new RelayCommand<InputDirectionDto>(dir => _engine.SetDirection(dir));
-            ShootCommand = new RelayCommand(_ => _engine.QueueShoot());
-            ReturnToMenuCommand = new RelayCommand(_ => ExitToMenuRequested?.Invoke());
+            ShootCommand = new RelayCommand(() => _engine.QueueShoot());
+            ReturnToMenuCommand = new RelayCommand(() => ExitToMenuRequested?.Invoke());
             _engine.OnTickCompleted += SyncState;
             _engine.OnGameOverReached += HandleGameOver;
             SyncState();
@@ -56,6 +60,10 @@ namespace ViewModel.ViewModels
             {
                 StartLoop(tickIntervalMs);
             }
+            MoveUpCommand = new RelayCommand(() => _engine.SetDirection(InputDirectionDto.Up));
+            MoveDownCommand = new RelayCommand(() => _engine.SetDirection(InputDirectionDto.Down));
+            MoveLeftCommand = new RelayCommand(() => _engine.SetDirection(InputDirectionDto.Left));
+            MoveRightCommand = new RelayCommand(() => _engine.SetDirection(InputDirectionDto.Right));
         }
         //public void ManualTick() => _engine.Tick();
         private async void StartLoop(int intervalMs)

@@ -45,15 +45,13 @@ namespace ViewModel.ViewModels
             _userRepo = userRepo ?? throw new ArgumentNullException(nameof(userRepo));
             _levelRepo = levelRepo ?? throw new ArgumentNullException(nameof(levelRepo));
             _uow = uow ?? throw new ArgumentNullException(nameof(uow));
-
             SelectExistingUserCommand = new RelayCommand(
-                _ => SelectExistingUser(),
-                _ => SelectedUser != null
+                SelectExistingUser,
+                () => SelectedUser != null
             );
-
             CreateNewUserCommand = new RelayCommand(
-                _ => CreateNewUser(),
-                _ => !string.IsNullOrWhiteSpace(NewUsername)
+                CreateNewUser,
+                () => !string.IsNullOrWhiteSpace(NewUsername)
             );
             LoadUsers();
         }
